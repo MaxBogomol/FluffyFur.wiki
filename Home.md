@@ -1,8 +1,13 @@
 # About
 
+If you want to use my library in your mod, you should know that you should have at least some experience in modding.  
+And remember, the library should not and does not do everything for you. It is just a tool to simplify.  
+
 # Setup Guide
 
-#### INSTALLATION STABLE
+#### Installation Stable
+
+Recommended installation option.
 
 ```properties
 gradle.properties:
@@ -33,7 +38,11 @@ dependencies {
    implementation fg.deobf("curse.maven:fluffy-fur-1097456:${fluffy_fur_version}") // <-- version from CurseForge here
 }
 ```
-#### INSTALLATION DEV
+
+#### Installation Dev
+
+I use this option when developing mods to quickly change the code.  
+Not recommended.
 
 Duplicate the project, run it in IDE and publish to local maven using
 _Running:_ `gradlew publishToMavenLocal`
