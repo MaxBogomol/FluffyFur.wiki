@@ -66,6 +66,8 @@ dependencies {
 
 ### Mixins
 
+Fluffy Fur uses mixins, and without the appropriate plugin in your project, the game will not start.  
+
 ```groovy
 buildscript {
     repositories {
@@ -84,3 +86,5 @@ apply plugin: 'eclipse'
 apply plugin: 'maven-publish'
 apply plugin: 'org.spongepowered.mixin'
 ```
+
+For more info, consult the [Mixin wiki](https://github.com/SpongePowered/Mixin/wiki/Mixins-on-Minecraft-Forge).
