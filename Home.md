@@ -90,3 +90,13 @@ plugins {
 ```
 
 For more info, consult the [Mixin wiki](https://github.com/SpongePowered/Mixin/wiki/Mixins-on-Minecraft-Forge).
+
+# Features
+
+- Particles
+- Renders
+- Screenshake
+- Item Models
+- Item Skins
+- Player Skins
+- [Meow :3](https://github.com/MaxBogomol/FluffyFur/wiki/Meow-:3)
