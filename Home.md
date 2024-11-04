@@ -1,19 +1,25 @@
 # About
 
+"Fluffy Fur" - a mod library by MaxBogomol.  
+When I was developing Wizard's Reborn, all the renders code were inside the mod, but then I realized that I wanted to create other mods.  
+So, I took all the features from Wizard's Reborn and moved them to my library called Fluffy Fur, greatly improving everything and adding a lot of new things.  
+It's very furry.  
+
 If you want to use my library in your mod, you should know that you should have at least some experience in modding.  
 And remember, the library should not and does not do everything for you. It is just a tool to simplify.  
 
 # Setup Guide
-
-#### Installation Stable
-
-Recommended installation option.
 
 ```properties
 gradle.properties:
 minecraft_version = version here
 fluffy_fur_version = version here
 ```
+
+#### Installation Stable
+
+Recommended installation option.
+
 ```groovy
 // Modrinth way
 repositories {
