@@ -1,7 +1,7 @@
 Documentation - English:
 
 1. [Home](https://github.com/MaxBogomol/FluffyFur/wiki)
-2. [Particles](https://github.com/MaxBogomol/FluffyFur/wiki/Particles)
+2. [Particles](https://github.com/MaxBogomol/FluffyFur/wiki/Particles) (susling)
 3. [Meow :3](https://github.com/MaxBogomol/FluffyFur/wiki/Meow-:3)
 
 Документация - Русский:
