@@ -70,3 +70,34 @@ particleBuilder.addTickActor(target);
 При отключенной физике игнорирует коллизию с блоками.  
 По умолчанию включено.
 
+`randomVelocity(double), randomVelocity(double, double), randomVelocity(double, double, double)` - 
+
+`flatRandomVelocity(double, double, double)` - 
+
+`addVelocity(double, double, double)` - 
+
+`setVelocity(double, double, double)` - 
+
+`randomOffset(double), randomOffset(double, double), randomOffset(double, double, double)` - 
+
+`flatRandomOffset(double, double, double)` - 
+
+`enableForce(), enableForce(), enableForce(boolean)` -
+
+`setDistance(double)` -
+
+`enableDistanceSpawn(), disableDistanceSpawn(), setDistanceSpawn(boolean)` -
+
+`addAdditionalBuilder(ParticleBuilder)` -
+
+`clearAdditionalBuilders()` -
+
+`spawn(Level, Vec3), spawn(Level, double, double, double)` -
+
+`repeat(Level, Vec3, int), repeat(Level, double, double, double, int)` -
+
+`repeat(Level, Vec3, int, float), repeat(Level, double, double, double, int, float)` -
+
+`create(ParticleType<?>), create(RegistryObject<?>)` -
+
+`create(GenericParticleOptions)` -
