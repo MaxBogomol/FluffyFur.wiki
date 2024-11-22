@@ -1,13 +1,13 @@
-# Particles
+# Частицы
 
-Частицы в больших объёмах вызывают сильную нагрузку из-за огромного количества полигонов и логики каждого отдельной частицы.  
+Частицы в больших объёмах вызывают сильную нагрузку из-за огромного количества полигонов и логики каждой отдельной частицы.  
 Частицы являются лишь дополнением, а не заменой графики.
 
 ## ParticleBuilder
 
 ParticleBuilder - класс для просто вызова частиц в Fluffy Fur.
 
-### Methods
+### Методы
 
 `setRenderType(RenderType)` - устанавливает тип рендера.
 
@@ -74,9 +74,9 @@ particleBuilder.addTickActor(target);
 
 `flatRandomVelocity(double, double, double)` - 
 
-`addVelocity(double, double, double)` - 
+`addVelocity(double, double, double)` - добавляет
 
-`setVelocity(double, double, double)` - 
+`setVelocity(double, double, double)` - устанавливает
 
 `randomOffset(double), randomOffset(double, double), randomOffset(double, double, double)` - 
 
@@ -101,3 +101,33 @@ particleBuilder.addTickActor(target);
 `create(ParticleType<?>), create(RegistryObject<?>)` -
 
 `create(GenericParticleOptions)` -
+
+```java
+ParticleBuilder.create(FluffyFurParticles.WISP)
+        .setColorData(ColorParticleData.create(0, 0, 1, 1, 0, 0).build())
+        .setTransparencyData(GenericParticleData.create(0.5f, 0).setEasing(Easing.QUARTIC_OUT).build())
+        .setScaleData(GenericParticleData.create(0.3f, 2, 0).setEasing(Easing.ELASTIC_OUT).build())
+        .setLifetime(200, 100)
+        .randomVelocity(0.35f)
+        .repeat(level, x, y, z, 50);
+```
+
+## ParticleBehavior
+
+## CubeParticleBehavior
+
+## SphereParticleBehavior
+
+## SparkParticleBehavior
+
+## TrailParticleBehavior
+
+## ColorParticleData
+
+## GenericParticleData
+
+## SpinParticleData
+
+## LightParticleData
+
+## SpriteParticleData
