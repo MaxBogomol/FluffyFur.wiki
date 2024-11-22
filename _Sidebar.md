@@ -6,6 +6,6 @@ Documentation - English:
 
 Документация - Русский:
 
-1. [Главная](https://github.com/MaxBogomol/FluffyFur/wiki/Главная)
+1. [Главная](https://github.com/MaxBogomol/FluffyFur/wiki/Главная) (суслинг)
 2. [Частицы](https://github.com/MaxBogomol/FluffyFur/wiki/Частицы)
 3. [Мяу :3](https://github.com/MaxBogomol/FluffyFur/wiki/Мяу-:3)
