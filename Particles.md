@@ -59,15 +59,15 @@ With a value from 0 to 1 particle will slow down, and with a values greater than
 `setFriction(int, int)` - sets the Friction value plus a random value from 0 to second value.
 
 `enableCull(), disableCull(), setShouldCull(boolean)` - sets the Render culling.  
-Particles will not be rendered if the camera is not facing towards the particle. But because of that, the particle may not display correctly when the camera is rotated.
+Particles will not be rendered if the camera is not facing towards the particle. But because of that, the particle may not display correctly when the camera is rotated.  
 `False` by default.
 
 `enableRenderTraits(), disableRenderTraits(), setShouldRenderTraits(boolean)` - sets the parameters updating every render tick.  
-Used for more smooth particle rendering.
+Used for more smooth particle rendering.  
 `True` by default.
 
 `enablePhysics(), disablePhysics(), setHasPhysics(boolean)` - sets the Physics of particle.  
-When value is `false`, particle will ignore block collision.
+When value is `false`, particle will ignore block collision.  
 `True` by default.
 
 `randomVelocity(double), randomVelocity(double, double), randomVelocity(double, double, double)` - 
