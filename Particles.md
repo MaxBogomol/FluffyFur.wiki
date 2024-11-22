@@ -1,37 +1,37 @@
-# Частицы
+# Particles
 
-Частицы в больших объёмах вызывают сильную нагрузку из-за огромного количества полигонов и логики каждой отдельной частицы.  
-Частицы являются лишь дополнением, а не заменой графики.
+Overuse of particles can cause low performance due to the huge amount of polygons and logic of every single one of them.
+Particles are _addition_ to graphics, not it's full _replacement_.
 
 ## ParticleBuilder
 
-ParticleBuilder - класс для просто вызова частиц в Fluffy Fur.
+ParticleBuilder - Class for simply summoning particles in Fluffy Fur.
 
-### Методы
+### Methods
 
-`setRenderType(RenderType)` - устанавливает тип рендера.
+`setRenderType(RenderType)` - sets the Render type.
 
-`setParticleRenderType(ParticleRenderType)` - устанавливает тип рендера частицы.  
-Используется для ванильных типов рендера.  
-Например: `setParticleRenderType(ParticleRenderType.PARTICLE_SHEET_OPAQUE)`
+`setParticleRenderType(ParticleRenderType)` - sets **particle** Render type.  
+It's used for Vanilla Render types.  
+Example: `setParticleRenderType(ParticleRenderType.PARTICLE_SHEET_OPAQUE)`
 
-`setBehavior(ParticleBehavior)` - устанавливает поведение.
+`setBehavior(ParticleBehavior)` - sets Particle behaviour.
 
-`setColorData(ColorParticleData)` - устанавливает дату цвета.
+`setColorData(ColorParticleData)` - sets Color data.
 
-`setTransparencyData(GenericParticleData)` - устанавливает дату прозрачности.
+`setTransparencyData(GenericParticleData)` - sets Transparency data.
 
-`setScaleData(GenericParticleData)` - устанавливает дату размера.
+`setScaleData(GenericParticleData)` - sets Scale data.
 
-`setSpinData(SpinParticleData)` - устанавливает дату поворота.
+`setSpinData(SpinParticleData)` - sets Spin data.
 
-`setLightData(LightParticleData)` - устанавливает дату света.
+`setLightData(LightParticleData)` - sets Light data.
 
-`setSpriteData(SpriteParticleData)` - устанавливает дату спрайта.
+`setSpriteData(SpriteParticleData)` - sets Sprite data.
 
-`addTickActor(Consumer<GenericParticle>), addSpawnActor(Consumer<GenericParticle>), addRenderActor(Consumer<GenericParticle>)` - вызывает Consumer каждый раз при тике, спавне и тике рендера.  
-Используется для более гибкой настройки логики частицы.  
-Например:
+`addTickActor(Consumer<GenericParticle>), addSpawnActor(Consumer<GenericParticle>), addRenderActor(Consumer<GenericParticle>)` - creates the Consumer every time particle spawns, ticks and its render ticks.
+It's used for more advanced particle configuration.  
+Example:
 ```java
 final Consumer<GenericParticle> target = p -> {
     //p <-- particle
@@ -40,43 +40,43 @@ final Consumer<GenericParticle> target = p -> {
 particleBuilder.addTickActor(target);
 ```
 
-`clearActors(), clearTickActor(), clearSpawnActors(), clearRenderActors()` - очищает акторы.
+`clearActors(), clearTickActor(), clearSpawnActors(), clearRenderActors()` - clears all Actors.
 
-`setDiscardFunction(GenericParticleOptions.DiscardFunctionType)` - устанавливает функцию сброса (`NONE, INVISIBLE, ENDING_CURVE_INVISIBLE`)
+`setDiscardFunction(GenericParticleOptions.DiscardFunctionType)` - sets the Discard function for particle (`NONE, INVISIBLE, ENDING_CURVE_INVISIBLE`)
 
-`setLifetime(int)` - устанавливает время жизни.
+`setLifetime(int)` - sets the Lifetime value.
 
-`setLifetime(int, int)` - устанавливает время жизни плюс случайное значение от нуля до второго значения.
+`setLifetime(int, int)` - Sets the Lifetime value  plus a random value from 0 to second value.
 
-`setGravity(int)` - устанавливает гравитацию.
+`setGravity(int)` - sets the Gravity value.
 
-`setGravity(int, int)` - устанавливает гравитацию плюс случайное значение от нуля до второго значения.
+`setGravity(int, int)` - sets the Gravity value plus a random value from 0 to second value.
 
-`setFriction(int)` - устанавливает трение.  
-Работает по логике каждый тик умножает скорость на значение трения.  
-То есть, при значениях от 0 до 1, частица будет замедлятся, а при значениях больше 1 ускоряться.
+`setFriction(int)` - sets the Friction.  
+Friction works using it's own logic every tick, multiplying the value of Speed by its value.
+With a value from 0 to 1 particle will slow down, and with a values greater than 1 particle will accelerate.
 
-`setFriction(int, int)` - устанавливает трение плюс случайное значение от нуля до второго значения.
+`setFriction(int, int)` - sets the Friction value plus a random value from 0 to second value.
 
-`enableCull(), disableCull(), setShouldCull(boolean)` - устанавливает оптимизацию рендера.  
-Частицы не будут отображается, если камера не будет направлена в сторону частицы, но из-за этого, частица может отображаться некорректно при поворотах камеры.
-По умолчанию отключено.
+`enableCull(), disableCull(), setShouldCull(boolean)` - sets the Render culling.  
+Particles will not be rendered if the camera is not facing towards the particle. But because of that, the particle may not display correctly when the camera is rotated.
+`False` by default.
 
-`enableRenderTraits(), disableRenderTraits(), setShouldRenderTraits(boolean)` - устанавливает обновление параметров при рендер тике.  
-Используется для более плавного отображения.  
-По умолчанию включено.
+`enableRenderTraits(), disableRenderTraits(), setShouldRenderTraits(boolean)` - sets the parameters updating every render tick.  
+Used for more smooth particle rendering.
+`True` by default.
 
-`enablePhysics(), disablePhysics(), setHasPhysics(boolean)` - устанавливает физику.  
-При отключенной физике игнорирует коллизию с блоками.  
-По умолчанию включено.
+`enablePhysics(), disablePhysics(), setHasPhysics(boolean)` - sets the Physics of particle.  
+When value is `false`, particle will ignore block collision.
+`True` by default.
 
 `randomVelocity(double), randomVelocity(double, double), randomVelocity(double, double, double)` - 
 
 `flatRandomVelocity(double, double, double)` - 
 
-`addVelocity(double, double, double)` - добавляет
+`addVelocity(double, double, double)` -
 
-`setVelocity(double, double, double)` - устанавливает
+`setVelocity(double, double, double)` -
 
 `randomOffset(double), randomOffset(double, double), randomOffset(double, double, double)` - 
 
