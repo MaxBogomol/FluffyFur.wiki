@@ -93,7 +93,7 @@ For more info, consult the [Mixin wiki](https://github.com/SpongePowered/Mixin/w
 
 # Features
 
-- Particles
+- [Particles](https://github.com/MaxBogomol/FluffyFur/wiki/Particles)
 - Renders
 - Screenshake
 - Item Models
