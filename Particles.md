@@ -46,7 +46,7 @@ particleBuilder.addTickActor(target);
 
 `setLifetime(int)` - sets the Lifetime value.
 
-`setLifetime(int, int)` - Sets the Lifetime value  plus a random value from 0 to second value.
+`setLifetime(int, int)` - sets the Lifetime value  plus a random value from 0 to second value.
 
 `setGravity(int)` - sets the Gravity value.
 
