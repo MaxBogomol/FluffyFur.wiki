@@ -5,7 +5,7 @@ Particles are _addition_ to graphics, not its full _replacement_.
 
 ## ParticleBuilder
 
-ParticleBuilder - Class for simply summoning particles in Fluffy Fur.
+ParticleBuilder - Class for simply summoning particles with Fluffy Fur.
 
 ### Methods
 
@@ -29,7 +29,7 @@ Example: `setParticleRenderType(ParticleRenderType.PARTICLE_SHEET_OPAQUE)`
 
 `setSpriteData(SpriteParticleData)` - sets Sprite data.
 
-`addTickActor(Consumer<GenericParticle>), addSpawnActor(Consumer<GenericParticle>), addRenderActor(Consumer<GenericParticle>)` - creates the Consumer every time particle spawns, ticks and its render ticks.
+`addTickActor(Consumer<GenericParticle>), addSpawnActor(Consumer<GenericParticle>), addRenderActor(Consumer<GenericParticle>)` - creates the Consumer every time when particle spawns, ticks and its render ticks.
 It's used for more advanced particle configuration.  
 Example:
 ```java
@@ -46,7 +46,7 @@ particleBuilder.addTickActor(target);
 
 `setLifetime(int)` - sets the Lifetime value.
 
-`setLifetime(int, int)` - sets the Lifetime value  plus a random value from 0 to second value.
+`setLifetime(int, int)` - sets the Lifetime value plus a random value from 0 to second value.
 
 `setGravity(int)` - sets the Gravity value.
 
@@ -59,11 +59,11 @@ With a value from 0 to 1 particle will slow down, and with a values greater than
 `setFriction(int, int)` - sets the Friction value plus a random value from 0 to second value.
 
 `enableCull(), disableCull(), setShouldCull(boolean)` - sets the Render culling.  
-Particles will not be rendered if the camera is not facing towards the particle. But because of that, the particle may not display correctly when the camera is rotated.  
+Particles won't be rendered if the camera is not facing towards the particle. Because of culling, the particle may not be displayed correctly when the camera is rotated.  
 `False` by default.
 
 `enableRenderTraits(), disableRenderTraits(), setShouldRenderTraits(boolean)` - sets the parameters updating every render tick.  
-Used for more smooth particle rendering.  
+Used for smoother particle rendering.  
 `True` by default.
 
 `enablePhysics(), disablePhysics(), setHasPhysics(boolean)` - sets the Physics of particle.  
