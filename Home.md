@@ -95,8 +95,24 @@ For more info, consult the [Mixin wiki](https://github.com/SpongePowered/Mixin/w
 
 - [Particles](https://github.com/MaxBogomol/FluffyFur/wiki/Particles)
 - Renders
-- Screenshake
-- Item Models
-- Item Skins
+- Shaders
 - Player Skins
+- Item Skins
+- Custom menu
+- Creative sub-tabs
+- Built-in resource & data packs
+- Modded book
+- Easy networking
+- Screenshake
+- Raycast
+- Item particles
+- Item animations
+- Item Models
+- Attribute modifiers
+- Music modifiers
+- Loot modifiers
+- Custom languages
+- Custom splashes
+- Custom fonts
+
 - [Meow :3](https://github.com/MaxBogomol/FluffyFur/wiki/Meow-:3)
