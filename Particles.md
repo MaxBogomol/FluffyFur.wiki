@@ -9,11 +9,17 @@ ParticleBuilder - Class for simply summoning particles with Fluffy Fur.
 
 ### Methods
 
+`getParticleOptions() -> GenericParticleOptions` - 
+
 `setRenderType(RenderType)` - sets the Render type.
 
 `setParticleRenderType(ParticleRenderType)` - sets **particle** Render type.  
 It's used for Vanilla Render types.  
 Example: `setParticleRenderType(ParticleRenderType.PARTICLE_SHEET_OPAQUE)`
+
+`setBufferSource(MultiBufferSource)` - sets
+
+`setFormat(VertexFormat)` - sets Vertex format.
 
 `setBehavior(ParticleBehavior)` - sets Particle behaviour.
 
@@ -29,7 +35,7 @@ Example: `setParticleRenderType(ParticleRenderType.PARTICLE_SHEET_OPAQUE)`
 
 `setSpriteData(SpriteParticleData)` - sets Sprite data.
 
-`addTickActor(Consumer<GenericParticle>), addSpawnActor(Consumer<GenericParticle>), addRenderActor(Consumer<GenericParticle>)` - creates the Consumer every time when particle spawns, ticks and its render ticks.
+`addTickActor(Consumer<GenericParticle>), addSpawnActor(Consumer<GenericParticle>), addRenderActor(Consumer<GenericParticle>), addRenderPostActor(Consumer<GenericParticle>)` - creates the Consumer every time when particle spawns, ticks, render ticks and its end of render ticks.
 It's used for more advanced particle configuration.  
 Example:
 ```java
@@ -40,7 +46,7 @@ final Consumer<GenericParticle> target = p -> {
 particleBuilder.addTickActor(target);
 ```
 
-`clearActors(), clearTickActor(), clearSpawnActors(), clearRenderActors()` - clears all Actors.
+`clearActors(), clearTickActor(), clearSpawnActors(), clearRenderActors(), clearRenderPostActors()` - clears all Actors.
 
 `setDiscardFunction(GenericParticleOptions.DiscardFunctionType)` - sets the Discard function for particle (`NONE, INVISIBLE, ENDING_CURVE_INVISIBLE`)
 
