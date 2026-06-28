@@ -7,8 +7,6 @@ Particles are *addition* to graphics, not its full *replacement*.
 
 ParticleBuilder - Class for simply summoning particles with Fluffy Fur.
 
-### Methods
-
 `getParticleOptions() -> GenericParticleOptions` - 
 
 `setRenderType(RenderType)` - sets the Render type.
@@ -48,21 +46,21 @@ particleBuilder.addTickActor(target);
 
 `clearActors(), clearTickActor(), clearSpawnActors(), clearRenderActors(), clearRenderPostActors()` - clears all Actors.
 
-`setDiscardFunction(GenericParticleOptions.DiscardFunctionType)` - sets the Discard function for particle (`NONE, INVISIBLE, ENDING_CURVE_INVISIBLE`)
+`setDiscardFunction(GenericParticleOptions.DiscardFunctionType)` - sets the Discard function for particle [`NONE, INVISIBLE, ENDING_CURVE_INVISIBLE`]
 
 `setLifetime(int)` - sets the Lifetime value.
 
 `setLifetime(int, int)` - sets the Lifetime value plus a random value from 0 to second value.
 
-`setGravity(int)` - sets the Gravity value.
+`setGravity(float)` - sets the Gravity value.
 
-`setGravity(int, int)` - sets the Gravity value plus a random value from 0 to second value.
+`setGravity(float, float)` - sets the Gravity value plus a random value from 0 to second value.
 
-`setFriction(int)` - sets the Friction.  
+`setFriction(float)` - sets the Friction.  
 Friction works using it's own logic every tick, multiplying the value of Speed by its value.
 With a value from 0 to 1 particle will slow down, and with a values greater than 1 particle will accelerate.
 
-`setFriction(int, int)` - sets the Friction value plus a random value from 0 to second value.
+`setFriction(float, float)` - sets the Friction value plus a random value from 0 to second value.
 
 `enableCull(), disableCull(), setShouldCull(boolean)` - sets the Render culling.  
 Particles won't be rendered if the camera is not facing towards the particle. Because of culling, the particle may not be displayed correctly when the camera is rotated.  
@@ -104,7 +102,25 @@ When value is `false`, particle will ignore block collision.
 
 `repeat(Level, Vec3, int, float), repeat(Level, double, double, double, int, float)` -
 
-`create(ParticleType<?>), create(RegistryObject<?>)` -
+`spawnLine(Level, Vec3, Vec3)` -
+
+`repeatLine(Level, Vec3, Vec3, int)` -
+
+`repeatLine(Level, Vec3, Vec3, int, float)` -
+
+`spawnVoxelShape(Level, Vec3, VoxelShape), spawnVoxelShape(Level, double, double, double, VoxelShape)` -
+
+`spawnVoxelShape(Level, Vec3, VoxelShape, int), spawnVoxelShape(Level, double, double, double, VoxelShape, int)` -
+
+`spawnVoxelShape(Level, Vec3, VoxelShape, int, float), spawnVoxelShape(Level, double, double, double, VoxelShape, int, float)` -
+
+`spawnBoykisser(Level, Vec3, int, int, float, float, float, float, float, float)` -
+
+`spawnBoykisser(Level, Vec3, int, int, float, ParticleBuilder, float, float, float, float, float)` -
+
+`create(ParticleType<?>)` -
+
+`create(RegistryObject<?>)` -
 
 `create(GenericParticleOptions)` -
 
@@ -128,9 +144,9 @@ ParticleBuilder.create(FluffyFurParticles.WISP)
 
 ## TrailParticleBehavior
 
-## ColorParticleData
-
 ## GenericParticleData
+
+## ColorParticleData
 
 ## SpinParticleData
 
