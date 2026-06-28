@@ -115,4 +115,4 @@ For more info, consult the [Mixin wiki](https://github.com/SpongePowered/Mixin/w
 - Custom splashes
 - Custom fonts
 
-- [Meow :3](https://github.com/MaxBogomol/FluffyFur/wiki/Meow-:3)
+- [Meow :3](https://github.com/MaxBogomol/FluffyFur/wiki/Meow)
