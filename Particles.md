@@ -1,7 +1,7 @@
 # Particles
 
 Overuse of particles can cause low performance due to the huge amount of polygons and logic of every single one of them.
-Particles are _addition_ to graphics, not its full _replacement_.
+Particles are *addition* to graphics, not its full *replacement*.
 
 ## ParticleBuilder
 
